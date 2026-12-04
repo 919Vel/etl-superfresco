@@ -1,0 +1,12 @@
+# Archivos que git NO debe versionar.
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Entorno virtual
+.venv/
+venv/
+
+# Resultados generados por el ETL (se recrean al correrlo)
+salida/

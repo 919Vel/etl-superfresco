@@ -22,9 +22,21 @@ etl_superfresco/
 
 ## Como correrlo
 
+Primero se crea un entorno virtual (una "caja" de librerias propia del
+proyecto, para que no choque con otros), se activa, y recien ahi se instalan
+las librerias y se corre:
+
 ```
-pip install -r requirements.txt
-python main.py
+python -m venv .venv             # 1. crear el entorno (carpeta .venv)
+.venv\Scripts\Activate.ps1       # 2. activarlo (Windows PowerShell)
+pip install -r requirements.txt  # 3. instalar las librerias
+python main.py                   # 4. correr el ETL
 ```
+
+En Mac o Linux el paso 2 es `source .venv/bin/activate`. Para salir del
+entorno: `deactivate`.
+
+Alternativa moderna y mas rapida: [uv](https://docs.astral.sh/uv/). Los pasos
+1 a 3 se reducen a `uv venv` y `uv pip install -r requirements.txt`.
 
 El resultado queda en `salida/ingreso_por_categoria.csv`.

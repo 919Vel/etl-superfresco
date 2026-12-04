@@ -15,6 +15,8 @@ def main():
     df = extraer(ENTRADA)          # E: leer el CSV crudo
     resumen = transformar(df)      # T: limpiar y resumir
     cargar(resumen, SALIDA)        # L: guardar el resultado
+    top = resumen.iloc[0]          # la 1a fila: la categoria con mas ingreso
+    print(f"Categoria lider: {top['categoria']} ({top['valor']})")
     print("ETL terminado.")
 
 

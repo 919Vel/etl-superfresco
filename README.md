@@ -1,5 +1,6 @@
 # ETL SuperFresco
 Estud: Juan Camilo Otero
+# CARLOS DUVAN MUÑOZ CANO
 Pipeline ETL de ejemplo en Python para el Modulo 3 (Bases de Datos
 Estructuradas y No Estructuradas). Lee las ventas de SuperFresco desde un CSV,
 las resume por categoria y escribe el resultado.
@@ -40,3 +41,7 @@ Alternativa moderna y mas rapida: [uv](https://docs.astral.sh/uv/). Los pasos
 1 a 3 se reducen a `uv venv` y `uv pip install -r requirements.txt`.
 
 El resultado queda en `salida/ingreso_por_categoria.csv`.
+
+José Geovanny Angulo Imbachi -HOY: America 2 - 0 Casi
+
+Luis Esteban Ordoñez Erazo

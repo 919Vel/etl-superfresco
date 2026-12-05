@@ -40,3 +40,5 @@ Alternativa moderna y mas rapida: [uv](https://docs.astral.sh/uv/). Los pasos
 1 a 3 se reducen a `uv venv` y `uv pip install -r requirements.txt`.
 
 El resultado queda en `salida/ingreso_por_categoria.csv`.
+
+Luis Esteban Ordoñez Erazo
